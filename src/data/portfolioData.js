@@ -6,7 +6,7 @@ export const PROFILE = {
     '8th-Semester AI & Data Science Student building Python, AI/ML, and clean data workflows.',
   tagline: 'AI & DATA SCIENCE // PYTHON // ML',
   email: 'sundaracholieswaranms@gmail.com',
-  githubUrl: 'https://github.com',
+  githubUrl: 'https://github.com/sucho-404',
   location: 'Trichy, Tamil Nadu, India',
   degree: 'B.Tech — Artificial Intelligence & Data Science (2024–2027)',
   college: 'Mother Teresa College of Engineering and Technology',
@@ -31,7 +31,7 @@ export const PROJECTS = [
     tilt: -2,
     year: '2026',
     category: 'Internship · Applied ML',
-    githubUrl: 'https://github.com',
+    githubUrl: 'https://github.com/sucho-404',
     summary:
       'Completed a task-based virtual internship at CodeAlpha (Aug – Sep 2026), delivering Task 4 and practical Python & AI/ML applications built from scratch with clean OOP structure, debugging workflows, and full GitHub documentation.',
     highlights: [
@@ -52,7 +52,7 @@ export const PROJECTS = [
     tilt: 2,
     year: '2025',
     category: 'Academic Credential · Theory & Code',
-    githubUrl: 'https://github.com',
+    githubUrl: 'https://github.com/sucho-404',
     summary:
       'Rigorous engineering foundation in statistical reasoning, linear algebra, optimization, and exploratory data analysis applied through structured Python notebooks and problem sets.',
     highlights: [
@@ -72,7 +72,7 @@ export const PROJECTS = [
     tilt: -1.8,
     year: '2025–2026',
     category: 'Cloud Data · Labs',
-    githubUrl: 'https://github.com',
+    githubUrl: 'https://github.com/sucho-404',
     summary:
       'Hands-on cloud data warehousing and generative AI lab exercises exploring large-scale SQL querying, dataset transformations, and cloud-native ML workflows inside Google Cloud BigQuery.',
     highlights: [
@@ -92,7 +92,7 @@ export const PROJECTS = [
     tilt: 2,
     year: '2025–2026',
     category: 'Training · Novitech R&D & GUVI',
-    githubUrl: 'https://github.com',
+    githubUrl: 'https://github.com/sucho-404',
     summary:
       'Intensive 30-day hands-on sprint backed by Novitech R&D and GUVI training, focused on end-to-end data cleaning, exploratory visualization, feature engineering, and baseline machine learning pipelines.',
     highlights: [
@@ -112,7 +112,7 @@ export const PROJECTS = [
     tilt: -2,
     year: '2026',
     category: 'Design Engineering · UI/UX',
-    githubUrl: 'https://github.com',
+    githubUrl: 'https://github.com/sucho-404/sundar-portfolio',
     summary:
       'An editorial Brutalist and Swiss-grid personal portfolio engineered from scratch with React, Vite, Tailwind CSS, and Framer Motion—balancing monochrome typography, sage-green accents, and tactile spring physics.',
     highlights: [
